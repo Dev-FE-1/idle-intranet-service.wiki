@@ -47,5 +47,5 @@ git checkout origin/PR_브랜치_이름
 git checkout 원래_작업하던_브랜치
 
 # 임시 커밋 삭제 후 작업 내용 되돌리기
-git reset
+git reset HEAD~1
 ```
