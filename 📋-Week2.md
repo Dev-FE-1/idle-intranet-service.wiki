@@ -1,6 +1,5 @@
 ## 24/06/17(월) 회의
 
-![다운로드.jpeg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b5df8ca9-ce3d-4838-a145-53af9273b0db/db3b0e6f-3177-47ed-b487-12537b2ea6b2/%E1%84%83%E1%85%A1%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%85%E1%85%A9%E1%84%83%E1%85%B3.jpeg)
 
 ### 프로젝트 워크플로우
 
