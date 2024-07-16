@@ -9,7 +9,6 @@
    - 페이지 별 CSS 스타일링을 담당.
 2. **깃 컨벤션 준수**
    - 스택 및 컨벤션은 정리 문서에 명시된 대로 준수.
-   ![GitHub Branch Management](https://github.com/user-attachments/assets/ba1049b3-8596-41c3-ae60-41073ab3a527)
 
 ### 페이지 할당 및 역할 분담
 
