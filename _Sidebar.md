@@ -1,4 +1,6 @@
-- [[🏠 Home| Home]]
+# Home
+
+# Guide
 - [[💻 프로젝트 실행 가이드]]
 - [[🚀 프로젝트 시작 가이드]]
 - [[🧐 PR(Pull Request) 확인 가이드]]
