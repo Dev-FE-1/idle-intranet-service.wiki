@@ -14,7 +14,7 @@
 
 # 문서
 - [[🔍 기능명세서 ]]
-- [[📐 기획서 & 디자인(피그마)]]
+- [[📐 기획서 & 디자인(피그마)]](https://www.figma.com/design/RaYai2OkVl8sRBIqYNvYxD/%F0%9F%92%99%F0%9F%94%A5(mbt)idle---cubeIT%F0%9F%94%A5%F0%9F%92%99(Share)?node-id=61-7847)
 - [[🔒 보안 정책]]
 
 # 회의록
