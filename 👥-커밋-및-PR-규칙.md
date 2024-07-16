@@ -1,35 +1,31 @@
-# git
+### 커밋 컨벤션
+- **제목 형식**: `<타입>: <제목> (#이슈 번호)`
+  - 예: `feat: 로그인 기능 추가 (#1)`
+  - 제목은 변경 사항을 명확히 설명해야 하며, 마침표를 사용하지 않습니다.
 
-## **커밋 컨벤션**
+- **본문 작성**:
+  - 구체적인 내용을 "-"로 구분하여 여러 줄에 걸쳐 작성할 수 있습니다.
 
-[[angular/CONTRIBUTING.md at main · angular/angular](https://github.com/angular/angular/blob/main/CONTRIBUTING.md#-commit-message-format)](https://github.com/angular/angular/blob/main/CONTRIBUTING.md#-commit-message-format)
+- **커밋 타입**:
+  - `feat`: 새로운 기능 추가
+  - `fix`: 버그 수정
+  - `docs`: 문서 수정
+  - `settings`: 프로젝트 설정 관련 변경
+  - `style`: 코드 스타일 변경 (코드 로직에 영향을 주지 않는 변경)
+  - `refactor`: 코드 리팩토링
+  - `test`: 테스트 코드 추가 또는 수정
+  - `chore`: 기타 작업 (ex. .gitignore 수정)
+  - `design`: UI 디자인 변경
+  - `comment`: 주석 추가 또는 수정
+  - `rename`: 파일 또는 폴더명 변경
+  - `remove`: 파일 삭제
+  - `!BREAKING CHANGE`: 중대한 API 변경
+  - `!HOTFIX`: 긴급한 버그 수정
 
-- **build**: Changes that affect the build system or external dependencies (example scopes: gulp, broccoli, npm)
-- **ci**: Changes to our CI configuration files and scripts (examples: CircleCi, SauceLabs)
-- **docs**: Documentation only changes
-- **feat**: A new feature
-- **fix**: A bug fix
-- **perf**: A code change that improves performance
-- **refactor**: A code change that neither fixes a bug nor adds a feature
-- **test**: Adding missing tests or correcting existing tests
-- 설명은 한글로
-    - 마침표(.) 붙이지 않기
 
-![스크린샷 2024-06-17 오후 6.33.32.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/84c6b9a5-e81d-48f1-9d7d-546a1a748b8a/d96d0da9-d654-44b8-b366-4ad35448c3a2/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-06-17_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_6.33.32.png)
+### PR 규칙
+1. 한 명이 PR을 올리면 나머지 두 명의 승인이 필요합니다.
+2. 모든 PR은 `dev` 브랜치로 합병됩니다.
+3. PR 템플릿을 사용하며, 이미지 포함이 필요한 경우에만 올릴 수 있습니다.
 
-## **브랜치 생성방법**
-
-- 이슈를 생성한 후, '크리에이티브 브랜치' 버튼을 사용하여 각자의 브랜치를 만듭니다.
-    - https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-a-branch-for-an-issue)
-- 각자의 브랜치에서 작업을 완료한 후 pr요청을 합니다.
-- dev 브랜치로 푸시합니다.
-
-## **깃 플로우**
-
-main - dev -  feature
-
-## **pr규칙**
-
-1. 한 명이 Pull Request (PR)를 올리면 세 명이 모두 승인해야 합병(merge)이 가능합니다.
-2. `dev` 브랜치로의 합병은 필수입니다. (이 부분은 확인해 보세요.)
-3. PR 템플릿을 사용합니다. 이미지를 포함하고 싶은 경우에만 올릴 수 있습니다.
+이 규칙들은 팀의 원활한 협업과 효율적인 프로젝트 관리를 위해 설정되었습니다.
